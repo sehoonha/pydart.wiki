@@ -2,6 +2,8 @@
 
 ***
 * Easy install for Windows/Mac/Ubuntu
-* Angular momentum
+* Angular momentum of Skeleton
 * "World-State" class, which also include time and contact information
+* "World-config" class for duplicating the scene
 * Support multi-core optimization
+* "History" class?
