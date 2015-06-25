@@ -7,3 +7,5 @@
 * "World-config" class for duplicating the scene
 * Support multi-core optimization
 * "History" class?
+* Fetch skeleton quantities (q, qdot, M, C) as local
+* dof.value, dof.limit() ...
